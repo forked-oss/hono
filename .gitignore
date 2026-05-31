@@ -138,3 +138,6 @@ out
 # Claude Code local files
 CLAUDE.local.md
 settings.local.json
+
+# Weekly security audit artifacts
+.audit/
